@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import Logo from "./Logo";
 import { Reveal } from "@/components/motion/Reveal";
-import { SOCIAL_LINKS } from "@/constants";
+import { SOCIAL_LINKS, NAME } from "@/constants";
 
 const Footer = () => {
   return (
@@ -37,7 +37,7 @@ const Footer = () => {
 
           <Reveal>
             <div className="text-sm text-gray-400">
-              <p>Designed & Built by Yash Palav</p>
+              <p>Designed & Built by {NAME}</p>
               <p>&copy; {new Date().getFullYear()} All rights reserved.</p>
               <p className="mt-4">
                 Built with <span className="text-primary">React</span>,{" "}

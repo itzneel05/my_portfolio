@@ -3,16 +3,16 @@ import { ChevronDown } from "lucide-react";
 import Lottie from "lottie-react";
 import heroAnimationData from "../../assets/hero-page-animation.json";
 import { Reveal } from "@/components/motion/Reveal";
+import { NAME } from "@/constants";
 
 interface HeroSectionProps {
   onSectionClick: (section: string) => void;
 }
 
 const HERO_TEXTS = [
-  "Speedrun coder, RPG quest designer.",
   "Driven by curiosity and coffee.",
-  "Cycling enthusiast on a code journey.", 
-  "Blendering creativity with code.",
+  "Skilled in Flutter & Kotlin Development", 
+  "Fast Learner & Adaptable Problem Solver",
 ] as const;
 
 const HeroSection = ({ onSectionClick }: HeroSectionProps) => {
@@ -21,7 +21,7 @@ const HeroSection = ({ onSectionClick }: HeroSectionProps) => {
 
   useEffect(() => {
     const text = HERO_TEXTS[currentIndex];
-    let timeoutId: NodeJS.Timeout;
+    let timeoutId: ReturnType<typeof setTimeout>;
 
     if (currentText.length < text.length) {
       timeoutId = setTimeout(() => {
@@ -54,7 +54,7 @@ const HeroSection = ({ onSectionClick }: HeroSectionProps) => {
 
           <Reveal delay={0.05}>
             <h1 className="text-hero font-black text-foreground mb-4">
-              Yash Palav
+              {NAME}
             </h1>
           </Reveal>
 
@@ -67,7 +67,7 @@ const HeroSection = ({ onSectionClick }: HeroSectionProps) => {
           <Reveal delay={0.15}>
             <div className="max-w-2xl mx-auto md:mx-0">
               <p className="text-lg leading-relaxed text-foreground/80">
-                I’m a web developer who treats every project like a new game level to conquer blending speed, strategy, and creativity to build experiences that stand out. With a strong foundation in modern web technologies, I love crafting immersive web experiences, often experimenting with 3D models in Blender and integrating them into interactive UIs.
+                Passionate Mobile App Developer with strong experience in the Flutter framework, dedicated to mastering new technologies by learning from the basics up. Quick to adapt, always eager to dive deep into emerging concepts, with a side interest in cybersecurity that enhances secure app development. Fast learner committed to continuous growth and innovation.
               </p>
             </div>
           </Reveal>

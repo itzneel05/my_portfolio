@@ -7,7 +7,7 @@ const EmailSidebar = () => {
           className="text-gray-400 hover:text-primary transition-colors duration-300 font-mono text-md tracking-wider"
           style={{ writingMode: "vertical-rl", textOrientation: "mixed" }}
         >
-          yashpalav48@gmail.com
+          neelijner05@gmail.com
         </a>
         <div className="w-px h-20 bg-border" />
       </div>

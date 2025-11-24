@@ -1,4 +1,4 @@
-import { Download, Code2, Bike, Music, Wrench, Lightbulb, Users, Heart, Globe2, Brain } from "lucide-react";
+import { Download, Code2, Bike, Music, Wrench, Lightbulb, Users, Heart, Globe2, Brain, BookOpen, Gamepad } from "lucide-react";
 import Lottie from "lottie-react";
 import animationData from "../../assets/coder.json"; 
 import { Reveal } from "@/components/motion/Reveal";
@@ -6,14 +6,11 @@ import { Link } from "react-router-dom";
 
 const AboutSection = () => {
   const interests = [
-    { icon: Brain, label: "Continuous Learning", color: "primary" },
-    { icon: Bike, label: "Cycling", color: "secondary" },
+    { icon: Brain, label: "Fast Learning", color: "primary" },
+    { icon: Lightbulb, label: "Problem Solving", color: "secondary" },
     { icon: Music, label: "Music", color: "primary" },
-    { icon: Wrench, label: "Crafting", color: "secondary" },
-    { icon: Lightbulb, label: "Problem Solving", color: "primary" },
-    { icon: Users, label: "Team Leadership", color: "secondary" },
-    { icon: Heart, label: "Mentoring", color: "primary" },
-    { icon: Globe2, label: "Travelling", color: "secondary" },
+    { icon: BookOpen, label: "Reading", color: "secondary" },
+    { icon: Gamepad, label: "Gaming", color: "primary" },
   ];
 
   return (
@@ -37,7 +34,7 @@ const AboutSection = () => {
                   Who I Am
                 </h3>
                 <p className="text-foreground/80 leading-relaxed">
-                  I'm a web developer with a strong foundation in modern technologies, driven by curiosity and a focus on craft. I enjoy turning ideas into reliable, polished experiences and contributing to teams that value quality and impact.
+                  I am a passionate Mobile App Developer with a solid foundation in app design and development, driven by curiosity to explore new technologies and solve challenging problems. Alongside crafting seamless mobile experiences, I have a keen interest in cybersecurity, which helps me build secure and reliable applications for users.
                 </p>
               </div>
             </Reveal>
@@ -50,15 +47,15 @@ const AboutSection = () => {
                   Education
                 </h3>
                 <div className="space-y-2">
-                  <p className="text-foreground font-semibold">Diploma in Information Technology</p>
-                  <p className="text-foreground/70">Government Polytechnic Mumbai</p>
+                  <p className="text-foreground font-semibold">Bachelor of Computer Application</p>
+                  <p className="text-foreground/70">UCCC & SPBCBA & SDHG College of BCA & IT</p>
                   <div className="flex items-center gap-2 mt-2">
                     <span className="stat-badge text-xs">
-                      91.52% SCORE
+                      Pursing - 3rd Year
                     </span>
                   </div>
                   <p className="text-foreground/80 text-sm mt-3 leading-relaxed">
-                    Focused on web development, programming, and database management through hands-on, project-based learning.
+                    Focused on mobile app development and programming through hands-on, project-based learning.
                   </p>
                 </div>
               </div>
